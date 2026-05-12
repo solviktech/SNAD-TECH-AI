@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AI strategic execution handbook for Saudi engineering and infrastructure companies" />
+  <title>دليل استراتيجية الذكاء الاصطناعي — SNAD TECH</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body lang="ar">
+
+<div id="auth-screen" class="auth-screen" dir="rtl" aria-labelledby="auth-title">
+  <div class="auth-card">
+    <div class="auth-badge">Private Strategic Preview</div>
+    <h1>SNAD TECH · AI</h1>
+    <h2 id="auth-title">AI Strategy Handbook</h2>
+    <p class="auth-arabic">دليل استراتيجية الذكاء الاصطناعي</p>
+    <p class="auth-copy">Enter access password to continue</p>
+    <form id="auth-form" class="auth-form">
+      <input id="auth-password" type="password" placeholder="Enter access password" autocomplete="current-password" />
+      <button type="submit">Unlock</button>
+    </form>
+    <p id="auth-error" class="auth-error" role="alert" aria-live="polite"></p>
+  </div>
+</div>
+
+<div id="app-shell" class="app-shell locked" aria-hidden="true">
+
+<!-- Reading Progress Bar -->
+<div id="progress-bar"></div>
+
+<!-- ============================================================
+     NAVBAR
+     ============================================================ -->
+<nav id="navbar" role="navigation">
+  <div class="nav-logo">SNAD TECH · AI</div>
+
+  <div id="nav-links" class="nav-links">
+    <!-- Populated by i18n.js -->
+  </div>
+
+  <div class="lang-switcher">
+    <button class="lang-btn active" data-lang="ar">عر</button>
+    <button class="lang-btn" data-lang="en">EN</button>
+    <button class="lang-btn" data-lang="zh">中</button>
+  </div>
+
+  <button id="lock-page" class="lock-btn" type="button">قفل</button>
+
+  <button class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav Drawer -->
+<nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+  <!-- Populated by i18n.js -->
+</nav>
+
+<!-- ============================================================
+     SECTION 1 — HERO
+     ============================================================ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <div id="hero-eyebrow" class="hero-eyebrow"></div>
+    <h1 id="hero-title" class="hero-title"></h1>
+    <div id="hero-subtitle" class="hero-subtitle"></div>
+    <p id="hero-description" class="hero-description"></p>
+    <div id="hero-tags" class="hero-tags"></div>
+    <div class="hero-ctas">
+      <a href="#summary" class="btn btn-primary" id="hero-cta-primary"></a>
+      <a href="#roadmap" class="btn btn-secondary" id="hero-cta-secondary"></a>
+    </div>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 2 — EXECUTIVE SUMMARY
+     ============================================================ -->
+<section id="summary">
+  <div class="section">
+    <div id="summary-label" class="section-label"></div>
+    <h2 id="summary-title" class="section-title"></h2>
+    <p id="summary-subtitle" class="section-subtitle"></p>
+    <div id="summary-cards" class="cards-grid"></div>
+    <blockquote id="summary-core" class="core-statement"></blockquote>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 3 — STRATEGIC POSITIONING
+     ============================================================ -->
+<section id="positioning">
+  <div class="section">
+    <div id="positioning-label" class="section-label"></div>
+    <h2 id="positioning-title" class="section-title"></h2>
+    <p id="positioning-subtitle" class="section-subtitle"></p>
+    <div class="position-grid">
+      <div class="position-col avoid">
+        <div id="avoid-title" class="position-col-title"></div>
+        <ul id="avoid-list" class="position-list"></ul>
+      </div>
+      <div class="position-col build">
+        <div id="build-title" class="position-col-title"></div>
+        <ul id="build-list" class="position-list"></ul>
+      </div>
+    </div>
+    <blockquote id="positioning-conclusion" class="core-statement"></blockquote>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 4 — AI FUNDAMENTALS
+     ============================================================ -->
+<section id="fundamentals">
+  <div class="section">
+    <div id="fundamentals-label" class="section-label"></div>
+    <h2 id="fundamentals-title" class="section-title"></h2>
+    <p id="fundamentals-subtitle" class="section-subtitle"></p>
+    <div id="pillars-grid" class="pillars-grid"></div>
+    <div id="fundamentals-warning" class="warning-box"></div>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 5 — SAUDI OPPORTUNITY
+     ============================================================ -->
+<section id="saudi">
+  <div class="section">
+    <div id="saudi-label" class="section-label"></div>
+    <h2 id="saudi-title" class="section-title"></h2>
+    <p id="saudi-subtitle" class="section-subtitle"></p>
+    <div id="opp-stack" class="opportunity-stack"></div>
+    <div class="strengths-constraints">
+      <div class="sc-col strengths">
+        <div class="sc-title">✦ <span id="saudi-strengths-label"></span></div>
+        <ul id="saudi-strengths" class="sc-list"></ul>
+      </div>
+      <div class="sc-col constraints">
+        <div class="sc-title">△ <span id="saudi-constraints-label"></span></div>
+        <ul id="saudi-constraints" class="sc-list"></ul>
+      </div>
+    </div>
+    <blockquote id="saudi-position" class="core-statement"></blockquote>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 6 — GLOBAL BENCHMARK
+     ============================================================ -->
+<section id="benchmark">
+  <div class="section section-wide">
+    <div id="benchmark-label" class="section-label"></div>
+    <h2 id="benchmark-title" class="section-title"></h2>
+    <p id="benchmark-subtitle" class="section-subtitle"></p>
+
+    <div class="comparison-table-wrapper">
+      <table class="comparison-table" aria-label="Country Comparison">
+        <thead>
+          <tr>
+            <th id="th-country">Country</th>
+            <th id="th-stage">Stage</th>
+            <th id="th-focus">Focus</th>
+            <th id="th-strengths">Strengths</th>
+            <th id="th-bottlenecks">Bottlenecks</th>
+            <th id="th-lesson">Lesson for Us</th>
+          </tr>
+        </thead>
+        <tbody id="comparison-tbody"></tbody>
+      </table>
+    </div>
+
+    <div id="country-cards" class="country-cards-grid" style="margin-top:2rem;"></div>
+    <blockquote id="benchmark-quote" class="quote-box" style="margin-top:2rem;"></blockquote>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 7 — AI INFRASTRUCTURE
+     ============================================================ -->
+<section id="infrastructure">
+  <div class="section">
+    <div id="infra-label" class="section-label"></div>
+    <h2 id="infra-title" class="section-title"></h2>
+    <p id="infra-subtitle" class="section-subtitle"></p>
+    <div id="stack-layers" class="stack-layers"></div>
+    <div id="key-points" class="key-points" style="margin-top:1.5rem;"></div>
+    <div class="entry-points" style="margin-top:1.5rem;">
+      <div id="entry-points-title" class="entry-points-title"></div>
+      <ul id="entry-points-list" class="entry-list"></ul>
+    </div>
+    <div id="infra-caution" class="caution-box" style="margin-top:1.5rem;"></div>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 8 — INDUSTRY APPLICATIONS
+     ============================================================ -->
+<section id="industries">
+  <div class="section">
+    <div id="industries-label" class="section-label"></div>
+    <h2 id="industries-title" class="section-title"></h2>
+    <p id="industries-subtitle" class="section-subtitle"></p>
+    <div id="industry-accordion" class="industry-accordion"></div>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 9 — BUSINESS MODELS
+     ============================================================ -->
+<section id="models">
+  <div class="section">
+    <div id="models-label" class="section-label"></div>
+    <h2 id="models-title" class="section-title"></h2>
+    <p id="models-subtitle" class="section-subtitle"></p>
+    <div id="models-grid" class="models-grid"></div>
+    <div id="models-reminder" class="reminder-box"></div>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 10 — PRIORITY MAP
+     ============================================================ -->
+<section id="priority">
+  <div class="section">
+    <div id="priority-label" class="section-label"></div>
+    <h2 id="priority-title" class="section-title"></h2>
+    <p id="priority-subtitle" class="section-subtitle"></p>
+    <div id="priority-grid" class="priority-grid"></div>
+    <div id="priority-decision" class="decision-rule"></div>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 11 — CHINA PARTNER STRATEGY
+     ============================================================ -->
+<section id="china">
+  <div class="section">
+    <div id="china-label" class="section-label"></div>
+    <h2 id="china-title" class="section-title"></h2>
+    <p id="china-subtitle" class="section-subtitle"></p>
+    <div id="supplier-types" class="supplier-types-grid"></div>
+
+    <div id="questions-list" class="questions-list" style="margin-top:1.5rem;"></div>
+
+    <div class="scoring-table-wrapper" style="margin-top:2rem;">
+      <table class="scoring-table" aria-label="Supplier Scoring">
+        <thead>
+          <tr>
+            <th id="th-dimension">Dimension</th>
+            <th id="th-weight">Weight</th>
+          </tr>
+        </thead>
+        <tbody id="scoring-tbody"></tbody>
+      </table>
+    </div>
+
+    <div id="contract-list" class="contract-checklist" style="margin-top:2rem;"></div>
+    <blockquote id="china-conclusion" class="core-statement" style="margin-top:1.5rem;"></blockquote>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 12 — ROADMAP
+     ============================================================ -->
+<section id="roadmap">
+  <div class="section">
+    <div id="roadmap-label" class="section-label"></div>
+    <h2 id="roadmap-title" class="section-title"></h2>
+    <p id="roadmap-subtitle" class="section-subtitle"></p>
+    <div id="roadmap-timeline" class="roadmap-timeline"></div>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 13 — ORGANIZATION
+     ============================================================ -->
+<section id="org">
+  <div class="section">
+    <div id="org-label" class="section-label"></div>
+    <h2 id="org-title" class="section-title"></h2>
+    <p id="org-subtitle" class="section-subtitle"></p>
+    <div id="org-grid" class="org-grid"></div>
+    <blockquote id="org-talent" class="talent-principle"></blockquote>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 14 — RISK & COMPLIANCE
+     ============================================================ -->
+<section id="risks">
+  <div class="section">
+    <div id="risks-label" class="section-label"></div>
+    <h2 id="risks-title" class="section-title"></h2>
+    <p id="risks-subtitle" class="section-subtitle"></p>
+    <div id="risks-grid" class="risks-grid"></div>
+    <div class="red-lines">
+      <div id="red-lines-title" class="red-lines-title"></div>
+      <ul id="red-lines-list" class="red-line-list"></ul>
+    </div>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 15 — FINANCIAL EVALUATION
+     ============================================================ -->
+<section id="financial">
+  <div class="section">
+    <div id="financial-label" class="section-label"></div>
+    <h2 id="financial-title" class="section-title"></h2>
+    <p id="financial-subtitle" class="section-subtitle"></p>
+    <div id="eval-items" class="eval-items-grid"></div>
+    <blockquote id="poc-scale-rule" class="core-statement" style="margin:1.5rem 0;"></blockquote>
+    <div id="invest-categories" class="invest-categories"></div>
+  </div>
+</section>
+
+<hr class="section-sep" />
+
+<!-- ============================================================
+     SECTION 16 — ACTION CHECKLIST
+     ============================================================ -->
+<section id="checklist">
+  <div class="section">
+    <div id="checklist-label" class="section-label"></div>
+    <h2 id="checklist-title" class="section-title"></h2>
+    <p id="checklist-subtitle" class="section-subtitle"></p>
+    <div id="checklist-periods" class="checklist-periods"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer id="footer">
+  <blockquote id="footer-statement" class="footer-statement"></blockquote>
+  <p id="footer-copy" class="footer-copy"></p>
+</footer>
+
+<!-- Back to Top -->
+<button id="back-to-top" aria-label="Back to top">↑</button>
+
+</div>
+
+<!-- Scripts -->
+<script src="./assets/js/i18n.js"></script>
+<script src="./assets/js/main.js"></script>
+<script src="./assets/js/auth.js"></script>
+
+<!-- Fix missing labels for strengths/constraints (set by i18n after render) -->
+<script>
+  // Patch: label the strengths/constraints columns after language loads
+  const origApply = I18N.apply.bind(I18N);
+  // Labels are set inline in renderSaudiOpportunity via i18n.js directly
+</script>
+
+</body>
+</html>

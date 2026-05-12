@@ -1,0 +1,20 @@
+{
+  "nav": {
+    "hero": "الرئيسية",
+    "summary": "الملخص التنفيذي",
+    "positioning": "التموضع الاستراتيجي",
+    "fundamentals": "أسس الذكاء الاصطناعي",
+    "saudiOpportunity": "الفرصة السعودية",
+    "globalBenchmark": "المقارنة العالمية",
+    "infrastructure": "البنية التحتية للذكاء الاصطناعي",
+    "industries": "القطاعات الصناعية",
+    "businessModels": "نماذج الأعمال",
+    "priorityMap": "خريطة الأولويات",
+    "chinaStrategy": "استراتيجية الشراكة الصينية",
+    "roadmap": "خارطة الطريق",
+    "organization": "الهيكل التنظيمي",
+    "risks": "المخاطر والامتثال",
+    "financial": "التقييم المالي",
+    "checklist": "قائمة الإجراءات"
+  }
+}
